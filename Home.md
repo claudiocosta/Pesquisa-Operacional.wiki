@@ -1,1 +1,9 @@
-Welcome to the Pesquisa-Operacional wiki!
+Olá!
+
+Bem vindo(a) à Wiki do projeto **Pesquisa-Operacional** !
+
+***
+
+* Sobre o código
+* [Sobre as views] ()
+
